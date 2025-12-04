@@ -1,0 +1,99 @@
+
+:root {
+	--main: #73bcff;
+	--text:  #d8d9ff;
+	--main-lighter: #539bff;
+	--accent: #4766ff;
+	--bg-code:  #080213; 
+	--bg: #151020;
+}
+
+html {
+	background: var(--bg);
+	height: 100vh;
+	width: 100vw;
+}
+
+body {
+  color: var(--text);
+  font-family: sans-serif;
+  line-height: 1.5;
+  margin: 0;
+}
+
+
+h1, h2, h3, h4 {
+	color: var(--main);
+}
+
+body > * {
+	width: 60%;
+	margin: auto;
+}
+
+header {
+  border-bottom: 1px solid #222;
+}
+
+
+footer {
+  border-top: 1px solid #222;
+  margin-top: 3rem;
+}
+
+a {
+  color: var(--main-lighter);
+  text-decoration: none;
+}
+
+nav.header {
+	background-color: var(--accent);
+	width: 60vw;
+	margin: 0;
+	padding: 1rem 20%;
+}
+
+nav.header a {
+	color: var(--bg);
+	padding-right: 1.4rem;
+}
+
+/* Todos los elementos con clase highlight son generados por Hugo */
+.highlight > pre {
+	font-size: .9rem;
+	padding: .7rem;
+	background-color: var(--bg-code);
+}
+
+.highlight {
+	-webkit-box-shadow: 20px 20px 0px 0px rgba(0,0,0,0.75);
+	-moz-box-shadow: 20px 20px 0px 0px rgba(0,0,0,0.75);
+	box-shadow: 20px 20px 0px 0px rgba(0,0,0,0.75);
+}
+
+main > article {
+	background-color: #222;
+	padding: 0.1rem 1.5rem 1.2rem 1.5rem;
+	margin-top: 0.5rem;
+	border-radius: 12px;
+}
+
+article > h2 {
+	text-decoration: underline wavy var(--accent) 2px;
+	text-underline-offset: 5px;
+}
+
+span.tag {
+	background-color: var(--accent);
+	padding: 3px 12px;
+	border-radius: 14px;
+	margin-right: 7px;
+}
+
+span.tag > a {
+	color: var(--text);
+}
+
+section#tags {
+	margin: 2rem 0;
+}

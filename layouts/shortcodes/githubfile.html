@@ -1,0 +1,32 @@
+{{ $repo := .Get "repo" }}
+{{ $branch := .Get "branch" }}
+{{ $file := .Get "file" }}
+{{ $author := .Get "author"}}
+{{ if not $author }}
+	{{ $author = "FedericoVarela" }}
+{{ end }}
+
+{{ $raw := printf "https://raw.githubusercontent.com/%s/%s/%s/%s" $author $repo $branch $file  }}
+
+
+<!-- https://discourse.gohugo.io/t/is-there-a-way-to-embed-raw-github-url-in-hugo/39957/6 */ -->
+{{ with resources.GetRemote $raw }}
+  {{ with .Err }}
+    {{ errorf "%s" . }}
+  {{ else }}
+    {{ $lang := path.Ext $raw | strings.TrimPrefix "." }}
+    {{ highlight .Content $lang }}
+  {{ end }}
+{{ else }}
+  {{ errorf "Unable to get remote resource." }}
+{{ end }}
+
+{{ $visual := printf "https://github.com/%s/%s/blob/%s/%s" $author $repo $branch $file }}
+<center>
+	<a href="{{ $visual }}">
+		<i>
+			View in Github
+		</i>
+	</a>
+</center>
+

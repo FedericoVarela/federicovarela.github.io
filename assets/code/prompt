@@ -1,0 +1,11 @@
+on 🌱 master [🤷 ] 
+  prueba-nom [ 20:09:01 ] via 🦀 v1.72.0 |>  ll
+Permissions Size User Date Modified Name
+.rw-r--r--   534 fede 17 Dec 23:05   article.md
+.rw-r--r--   807 fede 10 Dec 20:45   Cargo.lock
+.rw-r--r--   193 fede 10 Dec 20:45   Cargo.toml
+drwxr-xr-x     - fede 21 Dec 20:03   src
+drwxr-xr-x     - fede 10 Dec 20:40   target
+on 🌱 master [🤷 ] 
+  prueba-nom [ 20:09:02 ] via 🦀 v1.72.0 |>  
+
