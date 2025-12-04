@@ -22,4 +22,6 @@ theme = "theme-hugo"
     style = 'nord'
     tabWidth = 4
 
-
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
