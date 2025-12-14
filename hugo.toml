@@ -19,7 +19,7 @@ theme = "theme-hugo"
     lineNumbersInTable = false
     noClasses = true
     noHl = false
-    style = 'nord'
+    style = 'catppuccin-latte'
     tabWidth = 4
 
 [caches]

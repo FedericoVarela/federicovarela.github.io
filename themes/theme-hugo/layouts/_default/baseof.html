@@ -5,14 +5,18 @@
 </head>
 <body>
   {{ partial "navbar.html" . }}
-  <header>
-    {{ partial "header.html" . }}
-  </header>
-  <main>
-    {{ block "main" . }}{{ end }}
-  </main>
-  <footer>
-    {{ partial "footer.html" . }}
-  </footer>
+
+  <div class="main-content">
+	  <header>
+		{{ partial "header.html" . }}
+	  </header>
+	  <main>
+		{{ block "main" . }}{{ end }}
+	  </main>
+	  <footer>
+		{{ partial "footer.html" . }}
+	  </footer>
+			
+  </div>
 </body>
 </html>
