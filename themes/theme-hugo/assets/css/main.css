@@ -113,10 +113,10 @@ article {
 	box-shadow: 10px 10px 0px 0px var(--text);
 }
 
-article > h2 {
-	text-decoration: underline wavy var(--accent) 2px;
-	text-underline-offset: 5px;
-}
+/* article > h2 { */
+/* 	text-decoration: underline  var(--accent) 2px; */
+/* 	text-underline-offset: 5px; */
+/* } */
 
 span.tag {
 	background-color: var(--accent);
