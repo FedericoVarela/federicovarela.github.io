@@ -10,8 +10,14 @@
 	--gradient-bottom: #1e90ff;
 }
 
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+   
+
 html {
-	background: var(--gradient-bottom), var(--gradient-middle),  var(--gradient-top)
+	background: var(--gradient-bottom), var(--gradient-middle),  var(--gradient-top);
 	background: -webkit-linear-gradient(45deg, var(--gradient-bottom), var(--gradient-middle), var(--gradient-top));
 	background: linear-gradient(45deg, var(--gradient-bottom), var(--gradient-middle), var(--gradient-top));
 	height: 100vh;
